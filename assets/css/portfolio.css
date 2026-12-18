@@ -1,0 +1,79 @@
+/* Portfolio additions to the original HTML5 UP Solid State theme. */
+html { scroll-behavior: smooth; }
+.portfolio-page #banner { padding: 7em 0 5em; }
+.portfolio-page #banner .inner { width: 55em; max-width: calc(100% - 4em); }
+.portfolio-page #banner h2 { margin-top: .55em; }
+.portfolio-page #banner p { margin-bottom: 1.8em; }
+.portfolio-page #banner .actions { margin-bottom: 0; }
+.portfolio-page .eyebrow {
+    display: block;
+    color: #b7c8f1;
+    font: 700 .75em/1.6 Raleway, sans-serif;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+.portfolio-page .major { margin-top: .6em; }
+.portfolio-page #usb-mouse-project,
+.portfolio-page #balloon-escape { scroll-margin-top: 5em; }
+.portfolio-page .project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .55em;
+    padding: 0;
+    margin: -1em 0 2em;
+    list-style: none;
+}
+.portfolio-page .project-tags li {
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 2em;
+    padding: .2em .85em;
+    font-size: .85em;
+}
+.portfolio-page .project-actions { margin-top: 2em; }
+.portfolio-page .project-evidence {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 1.5em;
+    align-items: start;
+}
+.portfolio-page .project-evidence figure { min-width: 0; margin: 0; }
+.portfolio-page .evidence-image {
+    display: block;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: .3em;
+    background: #101318;
+}
+.portfolio-page .evidence-image img { display: block; width: 100%; height: auto; }
+.portfolio-page figcaption { margin-top: .8em; font-size: .9em; line-height: 1.65; color: #d3d9e8; }
+.portfolio-page #footer > .inner { padding: 3em 0; }
+.portfolio-page #footer .copyright { margin-top: 2em; }
+.portfolio-page a:focus-visible { outline: 3px solid #b7c8f1; outline-offset: 5px; }
+.skip-link {
+    position: absolute;
+    left: -10000px;
+    top: .7em;
+    z-index: 10010;
+    padding: .6em 1em;
+    background: #fff;
+    color: #172b4d;
+}
+.skip-link:focus { left: 1em; }
+@media screen and (max-width: 736px) {
+    .portfolio-page #banner { padding: 5.5em 0 3em; }
+    .portfolio-page #banner h2 { font-size: 1.65em; }
+    .portfolio-page #banner .actions { display: flex; flex-direction: column; gap: .8em; }
+    .portfolio-page #banner .actions li { width: 100%; padding: 0; }
+    .portfolio-page #banner .actions .button {
+        width: 100%; white-space: normal; height: auto; min-height: 3.75em;
+        line-height: 1.6; display: flex; align-items: center; justify-content: center;
+        padding: .8em 1em;
+    }
+    .portfolio-page .project-evidence { grid-template-columns: minmax(0, 1fr); gap: 2em; }
+    .portfolio-page .project-actions { display: flex; flex-direction: column; gap: .8em; }
+    .portfolio-page .project-actions li { width: 100%; padding: 0; }
+    .portfolio-page .project-actions a { display: block; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
